@@ -85,12 +85,14 @@ Static tripod-mounted 9:16 vertical realistic dusk video of a calm harbor. A dar
 ## 3. Deliverables (Videos)
 
 ### Original Reference Video
+https://github.com/user-attachments/assets/2d2afa78-ca25-4088-a423-50372db88b04
 
-<video src="https://github.com/user-attachments/assets/10023b73-8203-4f82-99bc-65793cd24f8f" controls width="100%"></video>
+
 
 ### Final AI-Generated Video
+https://github.com/user-attachments/assets/944fabe3-4ade-4d82-95c9-cf83d0c209a6
 
-<video src="https://github.com/user-attachments/assets/a1bf082b-355e-4289-84f9-20f3fbc43602" controls width="100%"></video>
+
 
 ---
 
